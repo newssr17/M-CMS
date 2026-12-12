@@ -10,6 +10,24 @@
       "filterable": 1
     },
     {
+      "key": "ffzy5_tv",
+      "name": "非凡资源站",
+      "type": 1,
+      "api": "https://ffzy5.tv/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "slapibf_com",
+      "name": "森林资源站",
+      "type": 1,
+      "api": "https://slapibf.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "apiyutu_com",
       "name": "玉兔资源站",
       "type": 1,
@@ -55,28 +73,10 @@
       "filterable": 1
     },
     {
-      "key": "jkunzyapi_com",
-      "name": "JKUN资源站",
+      "key": "suonizy_net",
+      "name": "索尼采集站",
       "type": 1,
-      "api": "https://jkunzyapi.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "json_xingba222_com",
-      "name": "杏吧资源站",
-      "type": 1,
-      "api": "https://json.xingba222.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "heiliaozyapi_com",
-      "name": "黑料资源站",
-      "type": 1,
-      "api": "https://heiliaozyapi.com/api.php/provide/vod",
+      "api": "https://suonizy.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

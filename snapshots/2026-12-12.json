@@ -1,0 +1,445 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T15:22:19Z",
+  "counts": {
+    "viable": 54,
+    "top100": 54
+  },
+  "viable_domains": [
+    "lovedan.net",
+    "ddmf.net",
+    "mtzy5.com",
+    "huyazy.net",
+    "jyzyapi.com",
+    "api.guangsuapi.com",
+    "subocj.com",
+    "hongniuzy2.com",
+    "haohuazy.com",
+    "jszyapi.com",
+    "ffzy5.tv",
+    "slapibf.com",
+    "apilsbzy1.com",
+    "apiyutu.com",
+    "aosikazy.com",
+    "155api.com",
+    "naixxzy.com",
+    "suonizy.net",
+    "apidanaizi.com",
+    "jkunzyapi.com",
+    "json.xingba222.com",
+    "api.wujinapi.me",
+    "m3u8.apiyhzy.com",
+    "heiliaozyapi.com",
+    "jipinvip1.com",
+    "bfzyapi.com",
+    "api.xiaojizy.live",
+    "360zy.com",
+    "iqiyizyapi.com",
+    "ikunzyapi.com",
+    "www.mdzyapi.com",
+    "zuidazy.me",
+    "api.niuniuzy.me",
+    "tyyszyapi.com",
+    "cj.yayazy.net",
+    "api.apibdzy.com",
+    "api.douapi.cc",
+    "api.ddapi.cc",
+    "api.maoyanapi.top",
+    "thzy1.me",
+    "fqzy.me",
+    "bhziyuan.com",
+    "www.jingpinx.com",
+    "lbapi9.com",
+    "shayuapi.com",
+    "fhapi9.com",
+    "apilj.com",
+    "api.vnzyz.com",
+    "91md.me",
+    "www.msnii.com",
+    "www.gdlsp.com",
+    "www.pgxdy.com",
+    "www.xrbsp.com",
+    "www.kxgav.com"
+  ],
+  "top100": [
+    {
+      "rank": 1,
+      "domain": "lovedan.net",
+      "name": "艾旦资源站",
+      "score": 0.9728,
+      "api": "https://lovedan.net/api.php/provide/vod"
+    },
+    {
+      "rank": 2,
+      "domain": "ddmf.net",
+      "name": "蛋蛋魔法",
+      "score": 0.9628,
+      "api": "https://ddmf.net/api.php/provide/vod/"
+    },
+    {
+      "rank": 3,
+      "domain": "mtzy5.com",
+      "name": "茅台资源站",
+      "score": 0.9378,
+      "api": "https://mtzy5.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 4,
+      "domain": "huyazy.net",
+      "name": "虎牙资源站",
+      "score": 0.9314,
+      "api": "https://huyazy.net/api.php/provide/vod/"
+    },
+    {
+      "rank": 5,
+      "domain": "jyzyapi.com",
+      "name": "金鹰资源站",
+      "score": 0.9231,
+      "api": "https://jyzyapi.com/provide/vod/"
+    },
+    {
+      "rank": 6,
+      "domain": "api.guangsuapi.com",
+      "name": "光速资源站",
+      "score": 0.9231,
+      "api": "https://api.guangsuapi.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 7,
+      "domain": "subocj.com",
+      "name": "速播资源站",
+      "score": 0.9231,
+      "api": "https://subocj.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 8,
+      "domain": "hongniuzy2.com",
+      "name": "红牛资源站",
+      "score": 0.923,
+      "api": "http://hongniuzy2.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 9,
+      "domain": "haohuazy.com",
+      "name": "豪华资源站",
+      "score": 0.923,
+      "api": "https://haohuazy.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 10,
+      "domain": "jszyapi.com",
+      "name": "极速资源站",
+      "score": 0.923,
+      "api": "https://jszyapi.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 11,
+      "domain": "ffzy5.tv",
+      "name": "非凡资源站",
+      "score": 0.9213,
+      "api": "https://ffzy5.tv/api.php/provide/vod/"
+    },
+    {
+      "rank": 12,
+      "domain": "slapibf.com",
+      "name": "森林资源站",
+      "score": 0.902,
+      "api": "https://slapibf.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 13,
+      "domain": "apilsbzy1.com",
+      "name": "老色X资源站",
+      "score": 0.9008,
+      "api": "https://apilsbzy1.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 14,
+      "domain": "apiyutu.com",
+      "name": "玉兔资源站",
+      "score": 0.9008,
+      "api": "https://apiyutu.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 15,
+      "domain": "aosikazy.com",
+      "name": "奥斯卡资源站",
+      "score": 0.9005,
+      "api": "https://aosikazy.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 16,
+      "domain": "155api.com",
+      "name": "155资源站",
+      "score": 0.8994,
+      "api": "https://155api.com/api.php/provide/vod"
+    },
+    {
+      "rank": 17,
+      "domain": "naixxzy.com",
+      "name": "奶香香资源站",
+      "score": 0.899,
+      "api": "https://naixxzy.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 18,
+      "domain": "suonizy.net",
+      "name": "索尼采集站",
+      "score": 0.8973,
+      "api": "https://suonizy.net/api.php/provide/vod/"
+    },
+    {
+      "rank": 19,
+      "domain": "apidanaizi.com",
+      "name": "大X子资源站",
+      "score": 0.8971,
+      "api": "https://apidanaizi.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 20,
+      "domain": "jkunzyapi.com",
+      "name": "JKUN资源站",
+      "score": 0.8965,
+      "api": "https://jkunzyapi.com/api.php/provide/vod"
+    },
+    {
+      "rank": 21,
+      "domain": "json.xingba222.com",
+      "name": "杏吧资源站",
+      "score": 0.8961,
+      "api": "https://json.xingba222.com/api.php/provide/vod"
+    },
+    {
+      "rank": 22,
+      "domain": "api.wujinapi.me",
+      "name": "无尽资源站",
+      "score": 0.8958,
+      "api": "https://api.wujinapi.me/api.php/provide/vod/"
+    },
+    {
+      "rank": 23,
+      "domain": "m3u8.apiyhzy.com",
+      "name": "樱花资源站",
+      "score": 0.8944,
+      "api": "https://m3u8.apiyhzy.com/api.php/provide/vod"
+    },
+    {
+      "rank": 24,
+      "domain": "heiliaozyapi.com",
+      "name": "黑料资源站",
+      "score": 0.8943,
+      "api": "https://heiliaozyapi.com/api.php/provide/vod"
+    },
+    {
+      "rank": 25,
+      "domain": "jipinvip1.com",
+      "name": "新极品资源站",
+      "score": 0.8916,
+      "api": "https://jipinvip1.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 26,
+      "domain": "bfzyapi.com",
+      "name": "暴风资源站",
+      "score": 0.8906,
+      "api": "https://bfzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 27,
+      "domain": "api.xiaojizy.live",
+      "name": "小鸡资源站",
+      "score": 0.8805,
+      "api": "https://api.xiaojizy.live/provide/vod/"
+    },
+    {
+      "rank": 28,
+      "domain": "360zy.com",
+      "name": "360资源站",
+      "score": 0.8795,
+      "api": "https://360zy.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 29,
+      "domain": "iqiyizyapi.com",
+      "name": "爱奇艺资源站",
+      "score": 0.879,
+      "api": "https://iqiyizyapi.com/api.php/provide/vod"
+    },
+    {
+      "rank": 30,
+      "domain": "ikunzyapi.com",
+      "name": "爱坤资源站",
+      "score": 0.8743,
+      "api": "https://ikunzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 31,
+      "domain": "www.mdzyapi.com",
+      "name": "魔都资源站",
+      "score": 0.8729,
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 32,
+      "domain": "zuidazy.me",
+      "name": "最大资源站",
+      "score": 0.8714,
+      "api": "http://zuidazy.me/api.php/provide/vod/"
+    },
+    {
+      "rank": 33,
+      "domain": "api.niuniuzy.me",
+      "name": "牛牛资源",
+      "score": 0.8714,
+      "api": "https://api.niuniuzy.me/api.php/provide/vod/"
+    },
+    {
+      "rank": 34,
+      "domain": "tyyszyapi.com",
+      "name": "天涯影视资源站",
+      "score": 0.8713,
+      "api": "https://tyyszyapi.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 35,
+      "domain": "cj.yayazy.net",
+      "name": "鸭鸭资源站",
+      "score": 0.867,
+      "api": "https://cj.yayazy.net/api.php/provide/vod/"
+    },
+    {
+      "rank": 36,
+      "domain": "api.apibdzy.com",
+      "name": "百度云资源站",
+      "score": 0.863,
+      "api": "https://api.apibdzy.com/api.php/provide/vod"
+    },
+    {
+      "rank": 37,
+      "domain": "api.douapi.cc",
+      "name": "豆豆资源站",
+      "score": 0.8377,
+      "api": "https://api.douapi.cc/api.php/provide/vod"
+    },
+    {
+      "rank": 38,
+      "domain": "api.ddapi.cc",
+      "name": "滴滴资源站",
+      "score": 0.8357,
+      "api": "https://api.ddapi.cc/api.php/provide/vod/"
+    },
+    {
+      "rank": 39,
+      "domain": "api.maoyanapi.top",
+      "name": "猫眼资源",
+      "score": 0.8325,
+      "api": "https://api.maoyanapi.top/api.php/provide/vod"
+    },
+    {
+      "rank": 40,
+      "domain": "thzy1.me",
+      "name": "桃花资源站",
+      "score": 0.8287,
+      "api": "https://thzy1.me/api.php/provide/vod/"
+    },
+    {
+      "rank": 41,
+      "domain": "fqzy.me",
+      "name": "番茄资源站",
+      "score": 0.8265,
+      "api": "https://fqzy.me/api.php/provide/vod/"
+    },
+    {
+      "rank": 42,
+      "domain": "bhziyuan.com",
+      "name": "百花资源站",
+      "score": 0.8241,
+      "api": "https://bhziyuan.com/api.php/provide/vod"
+    },
+    {
+      "rank": 43,
+      "domain": "www.jingpinx.com",
+      "name": "精品X资源站",
+      "score": 0.8206,
+      "api": "https://www.jingpinx.com/api.php/provide/vod"
+    },
+    {
+      "rank": 44,
+      "domain": "lbapi9.com",
+      "name": "乐播资源站",
+      "score": 0.8197,
+      "api": "https://lbapi9.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 45,
+      "domain": "shayuapi.com",
+      "name": "鲨鱼资源站",
+      "score": 0.8195,
+      "api": "https://shayuapi.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 46,
+      "domain": "fhapi9.com",
+      "name": "番号资源站",
+      "score": 0.8135,
+      "api": "http://fhapi9.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 47,
+      "domain": "apilj.com",
+      "name": "辣椒资源站",
+      "score": 0.8133,
+      "api": "https://apilj.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 48,
+      "domain": "api.vnzyz.com",
+      "name": "越南资源站",
+      "score": 0.8026,
+      "api": "https://api.vnzyz.com/api.php/provide/vod/"
+    },
+    {
+      "rank": 49,
+      "domain": "91md.me",
+      "name": "麻豆资源站",
+      "score": 0.7727,
+      "api": "https://91md.me/api.php/provide/vod/"
+    },
+    {
+      "rank": 50,
+      "domain": "www.msnii.com",
+      "name": "美少女资源站",
+      "score": 0.6516,
+      "api": "https://www.msnii.com/api/json.php"
+    },
+    {
+      "rank": 51,
+      "domain": "www.gdlsp.com",
+      "name": "香X儿资源站",
+      "score": 0.6513,
+      "api": "https://www.gdlsp.com/api/json.php"
+    },
+    {
+      "rank": 52,
+      "domain": "www.pgxdy.com",
+      "name": "黄av资源站",
+      "score": 0.6512,
+      "api": "https://www.pgxdy.com/api/json.php"
+    },
+    {
+      "rank": 53,
+      "domain": "www.xrbsp.com",
+      "name": "X水机资源站",
+      "score": 0.6511,
+      "api": "https://www.xrbsp.com/api/json.php"
+    },
+    {
+      "rank": 54,
+      "domain": "www.kxgav.com",
+      "name": "白嫖资源站",
+      "score": 0.6511,
+      "api": "https://www.kxgav.com/api/json.php"
+    }
+  ],
+  "digest": "410a37fa94ac022c"
+}

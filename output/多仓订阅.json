@@ -1,59 +1,59 @@
 {
   "urls": [
     {
-      "name": "影视源 #1-10",
+      "name": "影视源 #1-9",
       "url": "https://raw.githubusercontent.com/newssr17/M-CMS/main/output/configs/repo-01.json"
     },
     {
-      "name": "影视源 #11-19",
+      "name": "影视源 #10-18",
       "url": "https://raw.githubusercontent.com/newssr17/M-CMS/main/output/configs/repo-02.json"
     },
     {
-      "name": "影视源 #20-28",
+      "name": "影视源 #19-27",
       "url": "https://raw.githubusercontent.com/newssr17/M-CMS/main/output/configs/repo-03.json"
     },
     {
-      "name": "影视源 #29-37",
+      "name": "影视源 #28-36",
       "url": "https://raw.githubusercontent.com/newssr17/M-CMS/main/output/configs/repo-04.json"
     },
     {
-      "name": "影视源 #38-46",
+      "name": "影视源 #37-45",
       "url": "https://raw.githubusercontent.com/newssr17/M-CMS/main/output/configs/repo-05.json"
     },
     {
-      "name": "影视源 #47-55",
+      "name": "影视源 #46-54",
       "url": "https://raw.githubusercontent.com/newssr17/M-CMS/main/output/configs/repo-06.json"
     }
   ],
   "repos": [
     {
       "file": "configs/repo-01.json",
-      "name": "影视源 #1-10",
-      "sites": 10
+      "name": "影视源 #1-9",
+      "sites": 9
     },
     {
       "file": "configs/repo-02.json",
-      "name": "影视源 #11-19",
+      "name": "影视源 #10-18",
       "sites": 9
     },
     {
       "file": "configs/repo-03.json",
-      "name": "影视源 #20-28",
+      "name": "影视源 #19-27",
       "sites": 9
     },
     {
       "file": "configs/repo-04.json",
-      "name": "影视源 #29-37",
+      "name": "影视源 #28-36",
       "sites": 9
     },
     {
       "file": "configs/repo-05.json",
-      "name": "影视源 #38-46",
+      "name": "影视源 #37-45",
       "sites": 9
     },
     {
       "file": "configs/repo-06.json",
-      "name": "影视源 #47-55",
+      "name": "影视源 #46-54",
       "sites": 9
     }
   ]
