@@ -46,15 +46,6 @@
       "filterable": 1
     },
     {
-      "key": "aosikazy_com",
-      "name": "奥斯卡资源站",
-      "type": 1,
-      "api": "https://aosikazy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "155api_com",
       "name": "155资源站",
       "type": 1,
@@ -64,19 +55,28 @@
       "filterable": 1
     },
     {
-      "key": "naixxzy_com",
-      "name": "奶香香资源站",
+      "key": "heiliaozyapi_com",
+      "name": "黑料资源站",
       "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "api": "https://heiliaozyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "suonizy_net",
-      "name": "索尼采集站",
+      "key": "jkunzyapi_com",
+      "name": "JKUN资源站",
       "type": 1,
-      "api": "https://suonizy.net/api.php/provide/vod/",
+      "api": "https://jkunzyapi.com/api.php/provide/vod",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "json_xingba222_com",
+      "name": "杏吧资源站",
+      "type": 1,
+      "api": "https://json.xingba222.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
