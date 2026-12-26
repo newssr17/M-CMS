@@ -1,10 +1,19 @@
 {
   "sites": [
     {
-      "key": "api_apibdzy_com",
-      "name": "百度云资源站",
+      "key": "suonizy_net",
+      "name": "索尼采集站",
       "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
+      "api": "https://suonizy.net/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "json_xingba222_com",
+      "name": "杏吧资源站",
+      "type": 1,
+      "api": "https://json.xingba222.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -19,19 +28,19 @@
       "filterable": 1
     },
     {
-      "key": "api_niuniuzy_me",
-      "name": "牛牛资源",
+      "key": "api_xiaojizy_live",
+      "name": "小鸡资源站",
       "type": 1,
-      "api": "https://api.niuniuzy.me/api.php/provide/vod/",
+      "api": "https://api.xiaojizy.live/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "cj_yayazy_net",
-      "name": "鸭鸭资源站",
+      "key": "api_apibdzy_com",
+      "name": "百度云资源站",
       "type": 1,
-      "api": "https://cj.yayazy.net/api.php/provide/vod/",
+      "api": "https://api.apibdzy.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -55,28 +64,19 @@
       "filterable": 1
     },
     {
-      "key": "iqiyizyapi_com",
-      "name": "爱奇艺资源站",
+      "key": "api_ddapi_cc",
+      "name": "滴滴资源站",
       "type": 1,
-      "api": "https://iqiyizyapi.com/api.php/provide/vod",
+      "api": "https://api.ddapi.cc/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "api_douapi_cc",
-      "name": "豆豆资源站",
+      "key": "aosikazy_com",
+      "name": "奥斯卡资源站",
       "type": 1,
-      "api": "https://api.douapi.cc/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "suonizy_net",
-      "name": "索尼采集站",
-      "type": 1,
-      "api": "https://suonizy.net/api.php/provide/vod/",
+      "api": "https://aosikazy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
