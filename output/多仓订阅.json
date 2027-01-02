@@ -21,7 +21,7 @@
       "url": "https://raw.githubusercontent.com/newssr17/M-CMS/main/output/configs/repo-05.json"
     },
     {
-      "name": "影视源 #46-54",
+      "name": "影视源 #46-53",
       "url": "https://raw.githubusercontent.com/newssr17/M-CMS/main/output/configs/repo-06.json"
     }
   ],
@@ -53,8 +53,8 @@
     },
     {
       "file": "configs/repo-06.json",
-      "name": "影视源 #46-54",
-      "sites": 9
+      "name": "影视源 #46-53",
+      "sites": 8
     }
   ]
 }

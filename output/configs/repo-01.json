@@ -1,19 +1,19 @@
 {
   "sites": [
     {
-      "key": "lovedan_net",
-      "name": "艾旦资源站",
+      "key": "huyazy_net",
+      "name": "虎牙资源站",
       "type": 1,
-      "api": "https://lovedan.net/api.php/provide/vod",
+      "api": "https://huyazy.net/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "ddmf_net",
-      "name": "蛋蛋魔法",
+      "key": "jyzyapi_com",
+      "name": "金鹰资源站",
       "type": 1,
-      "api": "https://ddmf.net/api.php/provide/vod/",
+      "api": "https://jyzyapi.com/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -28,10 +28,28 @@
       "filterable": 1
     },
     {
-      "key": "huyazy_net",
-      "name": "虎牙资源站",
+      "key": "haohuazy_com",
+      "name": "豪华资源站",
       "type": 1,
-      "api": "https://huyazy.net/api.php/provide/vod/",
+      "api": "https://haohuazy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "subocj_com",
+      "name": "速播资源站",
+      "type": 1,
+      "api": "https://subocj.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "hongniuzy2_com",
+      "name": "红牛资源站",
+      "type": 1,
+      "api": "http://hongniuzy2.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -59,24 +77,6 @@
       "name": "极速资源站",
       "type": 1,
       "api": "https://jszyapi.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "jyzyapi_com",
-      "name": "金鹰资源站",
-      "type": 1,
-      "api": "https://jyzyapi.com/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "apiyutu_com",
-      "name": "玉兔资源站",
-      "type": 1,
-      "api": "https://apiyutu.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1

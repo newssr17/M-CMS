@@ -1,24 +1,6 @@
 {
   "sites": [
     {
-      "key": "suonizy_net",
-      "name": "索尼采集站",
-      "type": 1,
-      "api": "https://suonizy.net/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "json_xingba222_com",
-      "name": "杏吧资源站",
-      "type": 1,
-      "api": "https://json.xingba222.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "tyyszyapi_com",
       "name": "天涯影视资源站",
       "type": 1,
@@ -28,37 +10,19 @@
       "filterable": 1
     },
     {
-      "key": "api_xiaojizy_live",
-      "name": "小鸡资源站",
+      "key": "iqiyizyapi_com",
+      "name": "爱奇艺资源站",
       "type": 1,
-      "api": "https://api.xiaojizy.live/provide/vod/",
+      "api": "https://iqiyizyapi.com/api.php/provide/vod",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
     },
     {
-      "key": "api_apibdzy_com",
-      "name": "百度云资源站",
+      "key": "www_mdzyapi_com",
+      "name": "魔都资源站",
       "type": 1,
-      "api": "https://api.apibdzy.com/api.php/provide/vod",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "naixxzy_com",
-      "name": "奶香香资源站",
-      "type": 1,
-      "api": "https://naixxzy.com/api.php/provide/vod/",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "apidanaizi_com",
-      "name": "大X子资源站",
-      "type": 1,
-      "api": "https://apidanaizi.com/api.php/provide/vod/",
+      "api": "https://www.mdzyapi.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -73,10 +37,46 @@
       "filterable": 1
     },
     {
+      "key": "ikunzyapi_com",
+      "name": "爱坤资源站",
+      "type": 1,
+      "api": "https://ikunzyapi.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "aosikazy_com",
       "name": "奥斯卡资源站",
       "type": 1,
       "api": "https://aosikazy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "naixxzy_com",
+      "name": "奶香香资源站",
+      "type": 1,
+      "api": "https://naixxzy.com/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "fqzy_me",
+      "name": "番茄资源站",
+      "type": 1,
+      "api": "https://fqzy.me/api.php/provide/vod/",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "360zy_com",
+      "name": "360资源站",
+      "type": 1,
+      "api": "https://360zy.com/api.php/provide/vod/",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
